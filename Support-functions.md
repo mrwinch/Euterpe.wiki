@@ -8,5 +8,7 @@ Value: the string to convert
 Return: the integer value  
 
 ##ParsePageParam  
-This function split params passed to an HTML page into 
+This function split params passed to an HTML page into parameter and its value: returned value is a parametric array where any element is composed by a "Param" and "Value".  
+     function ParsePageParam(Src)  
+
 
