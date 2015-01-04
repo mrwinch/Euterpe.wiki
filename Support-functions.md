@@ -15,6 +15,7 @@ Src: is the link or the page you want to split
 Return: an array as described above  
 <b>Example</b>  
 
-    function ParsePageParam(https://www.google.it/webhp?client=ms-opera-mobile&gws_rd=cr,ssl&ei=Ru-oVNiB)  
+    function ParsePageParam("https://www.google.it/webhp?client=ms-opera-mobile&gws_rd=cr,ssl&ei=Ru-oVNiB")
+Return value: 
 
 
