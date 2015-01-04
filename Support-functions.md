@@ -4,5 +4,5 @@ Euterpe requires some support functions to generates itself: here you will find 
 This function convert a string with a value number in an integer value: for example string like "18" or "18px" are converted in an integer value 18.
     
      function PixelTxtToNumber(Value)
-Value: the string to convert
+Value: the string to convert  
 Return: the integer value
