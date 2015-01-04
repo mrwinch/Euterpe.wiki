@@ -1,3 +1,4 @@
 #Basic concepts
 Euterpe is a javascript framework based on dynamic inheritance: the main concept is javascript object created at page load (or at any other moment). Basically, Euterpe is a collection of javascript elements with many capabilities and users can easily increase them: any element, when created, generates a HTML object in page DOM and maintan it in a collection of objects (so it can be accessed in any moment and eventually modified). 
 The start point of the system is the Euterpe_Core_Object: this is an "abstract" element because it gives only capabilities for inheritance elements but it doesn't create any tag in DOM of the page. This means, you'll never find an Euterpe_Core_Object in your pages but all Euterpe elements in your page inherits from this.
+Instead, in all your pages you <b>have to</b> add an Euterpe_Page element: you can add only one Euterpe_Page per page because all other elements placed on it.
