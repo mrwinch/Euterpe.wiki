@@ -5,4 +5,8 @@ This function convert a string with a value number in an integer value: for exam
     
      function PixelTxtToNumber(Value)
 Value: the string to convert  
-Return: the integer value
+Return: the integer value  
+
+##ParsePageParam  
+This function split params passed to an HTML page into 
+
