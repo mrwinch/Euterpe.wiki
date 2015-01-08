@@ -48,7 +48,10 @@ function for user defined events. You can write something like this
 		var Page=new Euterpe_Page(20);
 		var Obj=new Euterpe_Panel(Page);
 		Obj.AddEventMgr("mouseover",FunctionForSystemEvent);
-		Obj.AddCustomEventMgr("Euterpe\_Move",FunctionForUserDefinedEvent);	
+		Obj.AddCustomEventMgr("Euterpe_Move",FunctionForUserDefinedEvent);	
 	} 
 </script>
 ```   
+  
+##Visual theme  
+Euterpe has a built-in system for manage visual themes in your page: to understand this mechanism, you may need to read also page about [Object appearance](Object\ appearance.md).
