@@ -106,8 +106,8 @@ now consider javascript part
 	}
 </script>
 ```  
-With this piece of script, you will create two button with different appeareance: function will automatically apply the correct class (__Midori\_Button\_Simple for 
-first button and __Midori\_Button\_Enhanced for the second one) so objects are rendered following css properties. Now suppose you want to change theme and use theme 
+With this piece of script, you will create two button with different appeareance: function will automatically apply the correct class (_Midori\_Button\_Simple_ for 
+first button and _Midori\_Button\_Enhanced_ for the second one) so objects are rendered following css properties. Now suppose you want to change theme and use theme 
 "Julius": very easy operation...
 ```javascript  
 <script>
