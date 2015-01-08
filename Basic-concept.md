@@ -55,3 +55,24 @@ function for user defined events. You can write something like this
   
 ##Visual theme  
 Euterpe has a built-in system for manage visual themes in your page: to understand this mechanism, you may need to read also page about [[Object appearance|Object appearance]].
+Theme is managed by Euterpe_Page with function SetTheme and GetTheme: in particular, using SetTheme you will set the theme used for the actual page. This means
+that all object will be rendered following theme name and theme type applied to the object. Let's make an example to understand this mechanism: suppose you have this
+css file 
+```css
+...  
+.Midori_Button_Simple{
+	background-color:#141414;
+	border-bottom: 1px solid #919191;
+}
+.Midori_Button_Enhanced{
+	background-color: #dbdbdb;
+	background-image: -ms-radial-gradient(center bottom, circle closest-corner, #FFFFFF 0%, #CBCBCB 100%);
+	background-image: -moz-radial-gradient(center bottom, circle closest-corner, #FFFFFF 0%, #CBCBCB 100%);
+	background-image: -o-radial-gradient(center bottom, circle closest-corner, #FFFFFF 0%, #CBCBCB 100%);
+	background-image: -webkit-gradient(radial, center bottom, 0, center bottom, 480, color-stop(0, #FFFFFF), color-stop(1, #CBCBCB));
+	background-image: -webkit-radial-gradient(center bottom, circle closest-corner, #FFFFFF 0%, #CBCBCB 100%);
+	background-image: radial-gradient(circle closest-corner at center bottom, #FFFFFF 0%, #CBCBCB 100%);
+	border-bottom: 1px solid #919191;
+}
+...
+```
