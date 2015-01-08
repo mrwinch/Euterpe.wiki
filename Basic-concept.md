@@ -10,7 +10,7 @@ is always maintained.
 Of course, first step is add alla js file used by objects showed: script Euterpe\_Core.js must be always included because it contains Euterpe core system.  
 Next step, is create an Euterpe\_Page object: you <b>have to do</b> this because all other Euterpe objects require a page to be showed or an ancestor placed 
 in an Euterpe\_Page. This operation can be easily done using operator new in a function  
-```  
+```javascript  
 <script src="Euterpe_Core.js"></script>  
 <script>  
 	function PageLoad(){  
@@ -21,7 +21,7 @@ in an Euterpe\_Page. This operation can be easily done using operator new in a f
 ```  
 After this step you can add all the object you want to the page object and manage page as you want. As you described above, creation of the page should be the 
 first step of your document so the script should be executed as soon as possible: my suggestion is to load at page loading  
-```  
+```html  
 <body onload="PageLoad()"> 
 ```  
 
@@ -36,7 +36,7 @@ function receive as input, data about the event and search in event managed list
 passed to function EventMgr.  
 After this explanation, we can speak about event managing: to manage an event you can use AddEventMgr or AddCustomEventMgr function: first for system events and second
 function for user defined events. You can write something like this  
-```  
+```javascript  
 <script>
 	function FunctionForSystemEvent(){
 		...
