@@ -26,4 +26,7 @@ first step of your document so the script should be executed as soon as possible
 ```  
 
 ##Event managing  
-Euterpe objects can manage both system event (onload, onmouseover, onmouseout,...)
+Euterpe objects can manage both system event (onload, onmouseover, onmouseout,...) and user defined events: first of all, you must understand difference between
+user defined events and system events. System events are generated from DOM element during execution of the page: for example "onload" of an image element or
+the "onmousemove" of a span area. User defined events are generated from Euterpe during loading of execution of them: for example, "Euterpe\_Resize" or "Euterpe\_Create"
+are events generated when you change size of an object ("Euterpe\_Resize") or when you create it ("Euterpe_Create"). 
