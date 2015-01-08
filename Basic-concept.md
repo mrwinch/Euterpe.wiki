@@ -33,4 +33,22 @@ are events generated when you change size of an object ("Euterpe\_Resize") or wh
 during objects operation: you can take a look at them in [Core events] (Core\ events.md) page.    
 Both system and user events are managed inside objects with function EventMgr: this is a local function that shouldn't be directly invoked in your script. This 
 function receive as input, data about the event and search in event managed list for the event happened: if found, connected function will be executed with parameter
-passed to function EventMgr. 
+passed to function EventMgr.  
+After this explanation, we can speak about event managing: to manage an event you can use AddEventMgr or AddCustomEventMgr function: first for system events and second
+function for user defined events. You can write something like this  
+```  
+<script>
+	function FunctionForSystemEvent(){
+		...
+	}
+	function FunctionForUserDefinedEvent(){
+		...
+	}
+	function PageLoad(){
+		var Page=new Euterpe_Page(20);
+		var Obj=new Euterpe_Panel(Page);
+		Obj.AddEventMgr("mouseover",FunctionForSystemEvent);
+		Obj.AddCustomEventMgr("Euterpe\_Move",FunctionForUserDefinedEvent);	
+	} 
+</script>
+```   
