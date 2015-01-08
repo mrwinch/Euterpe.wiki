@@ -30,7 +30,7 @@ Euterpe objects can manage both system event (onload, onmouseover, onmouseout,..
 user defined events and system events. System events are generated from DOM element during execution of the page: for example "onload" of an image element or
 the "onmousemove" of a span area. User defined events are generated from Euterpe during loading of execution of them: for example, "Euterpe\_Resize" or "Euterpe\_Create"
 are events generated when you change size of an object ("Euterpe\_Resize") or when you create it ("Euterpe_Create"). Euterpe system use some predefined event
-during objects operation: you can take a look at them in [Core events] (Core\ events.md) page.    
+during objects operation: you can take a look at them in [[Core events|Core events]] page.    
 Both system and user events are managed inside objects with function EventMgr: this is a local function that shouldn't be directly invoked in your script. This 
 function receive as input, data about the event and search in event managed list for the event happened: if found, connected function will be executed with parameter
 passed to function EventMgr.  
@@ -54,4 +54,4 @@ function for user defined events. You can write something like this
 ```   
   
 ##Visual theme  
-Euterpe has a built-in system for manage visual themes in your page: to understand this mechanism, you may need to read also page about [Object appearance](Object\ appearance.md).
+Euterpe has a built-in system for manage visual themes in your page: to understand this mechanism, you may need to read also page about [[Object appearance|Object appearance]].
