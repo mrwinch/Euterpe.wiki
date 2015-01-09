@@ -1,1 +1,1 @@
-Welcome to the Euterpe wiki!
+Welcome to the Euterpe wiki!  
