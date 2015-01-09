@@ -1,4 +1,4 @@
 [[Introduction|Home]]  
 [[Basic concepts|Basic concepts]]  
-[[     Faq|Faq]]
+&nbsp;&nbsp;&#8226; [[Faq|Faq]]
 
