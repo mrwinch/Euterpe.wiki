@@ -1,2 +1,2 @@
-[[Introduction|Home]]
+[[Introduction|Home]]  
 [[Basic concepts|Basic concepts]]
