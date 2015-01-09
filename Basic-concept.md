@@ -54,7 +54,7 @@ function for user defined events. You can write something like this
 ```   
   
 ##Visual theme  
-Euterpe has a built-in system for manage visual themes in your page: to understand this mechanism, you may need to read also page about [[Object appearance|Object appearance]].
+Euterpe has a built-in system for manage visual themes in your page: to understand this mechanism, you may need to read also page about [[Objects appearance|Objects appearance]].
 Theme is managed by Euterpe_Page with function SetTheme and GetTheme: in particular, using SetTheme you will set the theme used for the actual page. This means
 that all object will be rendered following theme name and theme type applied to the object: following appearance convention, class applied to the object is composed
 by theme name, character underscore and theme type name. Let's make an example to understand this mechanism: suppose you have this
